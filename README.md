@@ -39,3 +39,8 @@ The public URL must stay the same so the Google Site embed never needs editing.
 - Host: Cloudflare Pages (project `hall-pass-git`), connected to this repo —
   every push to `main` redeploys automatically; the live URL never changes.
 - Deploy check: 2026-10-29.
+
+## Teacher Guide & Pitch Deck
+
+- **Figma Slides Pitch Deck:** https://www.figma.com/slides/XVuvEqrsz46kZ8OagWMnZs
+- **Google Drive (`Hall Pass` folder):** https://drive.google.com/drive/folders/1M9zr2Yjz6zU3mBxYPCI4F4V2Uni3ugIl
